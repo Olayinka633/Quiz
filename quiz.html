@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brain Teaser Challenge</title>
+    <link rel="stylesheet" href="quiz.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="quiz-container">
+      <header>
+        <h1>🧠 Brain Teaser Challenge</h1>
+        <p>Test your knowledge with these 3 tricky questions!</p>
+      </header>
+
+      <form id="quiz-form">
+        <div class="question-card" id="question1">
+          <div class="question-number">Question 1</div>
+          <div class="question-text">
+            What is the only mammal capable of true flight?
+          </div>
+          <div class="options">
+            <label>
+              <input type="radio" name="q1" value="a" /> Flying squirrel
+            </label>
+            <label> <input type="radio" name="q1" value="b" /> Bat </label>
+            <label> <input type="radio" name="q1" value="c" /> Penguin </label>
+            <label> <input type="radio" name="q1" value="d" /> Colugo </label>
+          </div>
+          <div class="feedback hidden" id="feedback1"></div>
+        </div>
+
+        <div class="question-card" id="question2">
+          <div class="question-number">Question 2</div>
+          <div class="question-text">
+            Which country is home to the kangaroo?
+          </div>
+          <div class="options">
+            <label>
+              <input type="radio" name="q2" value="a" /> New Zealand
+            </label>
+            <label>
+              <input type="radio" name="q2" value="b" /> Australia
+            </label>
+            <label>
+              <input type="radio" name="q2" value="c" /> South Africa
+            </label>
+            <label>
+              <input type="radio" name="q2" value="d" /> Argentina
+            </label>
+          </div>
+          <div class="feedback hidden" id="feedback2"></div>
+        </div>
+
+        <div class="question-card" id="question3">
+          <div class="question-number">Question 3</div>
+          <div class="question-text">
+            What is the largest organ in the human body?
+          </div>
+          <div class="options">
+            <label> <input type="radio" name="q3" value="a" /> Liver </label>
+            <label> <input type="radio" name="q3" value="b" /> Brain </label>
+            <label> <input type="radio" name="q3" value="c" /> Skin </label>
+            <label> <input type="radio" name="q3" value="d" /> Heart </label>
+          </div>
+          <div class="feedback hidden" id="feedback3"></div>
+        </div>
+
+        <div class="controls">
+          <button type="button" id="check-answers">Check Answers</button>
+          <button type="reset" id="reset-btn">Try Again</button>
+        </div>
+      </form>
+
+      <div class="results hidden" id="results">
+        <h2>Your Results</h2>
+        <p id="score-display"></p>
+        <div id="celebration"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
